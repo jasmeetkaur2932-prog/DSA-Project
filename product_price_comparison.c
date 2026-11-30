@@ -9,7 +9,7 @@ struct Product {
 struct Product p[50];
 int n = 0;
 
-// Add product
+
 void add() {
     if (n == 50) {
         printf("Product list is full!\n");
@@ -30,7 +30,6 @@ void add() {
     printf("Product added!\n");
 }
 
-// Display products
 void display() {
     int i;
 
@@ -43,7 +42,7 @@ void display() {
         printf("%s - Rs. %.2f\n", p[i].name, p[i].price);
 }
 
-// Search product
+
 void search() {
     char name[30];
     int i, found = 0;
@@ -62,7 +61,7 @@ void search() {
         printf("Product not found!\n");
 }
 
-// Insertion Sort: Low to High
+
 void insertionSort() {
     int i, j;
     struct Product key;
@@ -82,7 +81,7 @@ void insertionSort() {
     display();
 }
 
-// Quick Sort: High to Low
+
 void quickSort(int low, int high) {
     if (low >= high) return;
 
@@ -107,7 +106,7 @@ void quickSort(int low, int high) {
     if (i < high) quickSort(i, high);
 }
 
-// Find cheapest product
+
 void cheapest() {
     int i, min = 0;
 
